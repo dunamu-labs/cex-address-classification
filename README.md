@@ -35,7 +35,7 @@ SHAP analysis on the best configuration attributes the largest share of model ou
 
 The labeled dataset covers 3,033,857 unique Ethereum addresses: 1,580,155 CEX addresses (52.08%) from 15 exchanges via Proof-of-Reserves disclosures, and 1,453,702 Non-CEX addresses (47.92%) across bridge, lending, DEX, ENS, and foundation categories. Each address carries 58 behavioral features spanning transaction statistics, ETH and ERC-20 flow, counterparty structure, contract interaction, gas behavior, internal transactions, and composite activity patterns, computed over five lookback windows from 30 to 730 days. The full taxonomy is documented in [`docs/feature_dictionary.md`](docs/feature_dictionary.md), and the PoR page used for each of the 15 exchanges is listed in [`docs/data_sources.md`](docs/data_sources.md).
 
-This repository does not include the raw address list, the feature extraction pipeline, or the experiment code used to produce the paper's results. Those stay in a private working environment; what's released publicly is a category-labeled feature dataset for follow-up research, available on request (see below).
+This repository does not include the raw address list, the feature extraction pipeline, or the experiment code used to produce the paper's results. Those stay in a private working environment; only a limited sample of the category-labeled feature dataset, with masked wallet addresses, is available on request (see below).
 
 ## Data availability
 
